@@ -1,0 +1,7 @@
+paho-mqtt>=2.1.0
+rich>=13.7.0
+reverse_geocoder>=1.5.1
+cryptography>=42.0.0
+meshtastic>=2.7.0
+iso3166>=2.1.1
+pycountry-convert>=0.7.2

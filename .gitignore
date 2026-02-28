@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+.cache/
+.config/
+*.pyc
+*.pyo
+*.pyd
+.DS_Store
+resume.txt
